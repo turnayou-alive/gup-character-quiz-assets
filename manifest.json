@@ -12,7 +12,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "西住 みほ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 1,
@@ -24,7 +26,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "武部 沙織",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 2,
@@ -36,7 +40,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "五十鈴 華",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 3,
@@ -48,7 +54,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "秋山 優花里",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 4,
@@ -60,7 +68,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "冷泉 麻子",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 5,
@@ -72,7 +82,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "角谷 杏",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 6,
@@ -84,7 +96,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "小山 柚子",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 7,
@@ -96,7 +110,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "河嶋 桃",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 8,
@@ -108,7 +124,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "磯辺 典子",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 9,
@@ -120,7 +138,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "近藤 妙子",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 10,
@@ -132,7 +152,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "河西 忍",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 11,
@@ -144,11 +166,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "佐々木 あけび",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 12,
-      "name": "凱撒",
+      "name": "凱薩（鈴木貴子）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/kaesaru/",
       "credit": null,
@@ -156,11 +180,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "カエサル",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 13,
-      "name": "艾爾文",
+      "name": "艾爾文（松本里子）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/elvin/",
       "credit": null,
@@ -168,11 +194,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "エルヴィン",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 14,
-      "name": "左衛門佐",
+      "name": "左衛門佐（杉山清美）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/saemon/",
       "credit": null,
@@ -180,11 +208,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "左衛門佐",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 15,
-      "name": "阿龍",
+      "name": "阿龍（野上武子）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/oryo/",
       "credit": null,
@@ -192,7 +222,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "おりょう",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 16,
@@ -204,7 +236,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "澤 梓",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 17,
@@ -216,7 +250,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "山郷 あゆみ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 18,
@@ -228,7 +264,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "丸山 紗希",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 19,
@@ -240,7 +278,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "阪口 桂利奈",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 20,
@@ -252,7 +292,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "宇津木 優季",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 21,
@@ -264,7 +306,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "大野 あや",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 22,
@@ -276,7 +320,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "園 みどり子(そど子)",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 23,
@@ -288,7 +334,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "後藤 モヨ子(ごも代)",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 24,
@@ -300,11 +348,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "金春 希美(パゾ美)",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 25,
-      "name": "中嶋麗羅",
+      "name": "中嶋（中嶋麗羅）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/nakajima/",
       "credit": null,
@@ -312,11 +362,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ナカジマ（中嶋 麗羅）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 26,
-      "name": "鈴木真莉阿",
+      "name": "鈴木（鈴木真莉阿）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/suzuki/",
       "credit": null,
@@ -324,11 +376,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "スズキ（鈴木 真莉阿）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 27,
-      "name": "星野慶子",
+      "name": "星野（星野慶子）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/hoshino/",
       "credit": null,
@@ -336,11 +390,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ホシノ（星野 慶子）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 28,
-      "name": "土屋夢屯",
+      "name": "土屋（土屋夢屯）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/tsuchiya/",
       "credit": null,
@@ -348,11 +404,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ツチヤ（土屋 夢屯）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 29,
-      "name": "貓田",
+      "name": "貓喵（貓田舞）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/nekonya/",
       "credit": null,
@@ -360,11 +418,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ねこにゃー（猫田 舞）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 30,
-      "name": "桃川",
+      "name": "桃桃虎（百瀨多希）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/momoga/",
       "credit": null,
@@ -372,11 +432,13 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ももがー（百瀬 多希）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 31,
-      "name": "日吉",
+      "name": "噗喲炭（日吉葵）",
       "file": null,
       "sourcePage": "https://girls-und-panzer.jp/chara/piyotan/",
       "credit": null,
@@ -384,7 +446,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ぴよたん（日吉 葵）",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 32,
@@ -396,7 +460,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "お銀",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 33,
@@ -408,7 +474,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ダージリン",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 34,
@@ -420,7 +488,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "オレンジペコ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 35,
@@ -432,7 +502,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "アッサム",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 36,
@@ -444,7 +516,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ローズヒップ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 37,
@@ -456,7 +530,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ケイ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 38,
@@ -468,7 +544,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ナオミ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 39,
@@ -480,7 +558,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "アリサ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 40,
@@ -492,7 +572,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "アンチョビ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 41,
@@ -504,7 +586,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "カルパッチョ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 42,
@@ -516,7 +600,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ペパロニ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 43,
@@ -528,7 +614,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "カチューシャ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 44,
@@ -540,7 +628,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ノンナ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 45,
@@ -552,7 +642,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "クラーラ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 46,
@@ -564,7 +656,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "西住 まほ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 47,
@@ -576,7 +670,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "逸見 エリカ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 48,
@@ -588,7 +684,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "西 絹代",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 49,
@@ -600,7 +698,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "福田",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 50,
@@ -612,7 +712,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "玉田",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 51,
@@ -624,7 +726,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "細見",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 52,
@@ -636,7 +740,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ミカ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 53,
@@ -648,7 +754,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "アキ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 54,
@@ -660,7 +768,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ミッコ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 55,
@@ -672,7 +782,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ヨウコ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 56,
@@ -684,7 +796,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "島田 愛里寿",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 57,
@@ -696,7 +810,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "メグミ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 58,
@@ -708,7 +824,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "アズミ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 59,
@@ -720,7 +838,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "ルミ",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 60,
@@ -732,7 +852,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "マリー",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 61,
@@ -744,7 +866,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "安藤",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 62,
@@ -756,7 +880,9 @@
       "rightsStatus": "unconfirmed",
       "enabled": false,
       "sourceStatus": "historical review; URL not revalidated",
-      "assetType": "official_character_art"
+      "assetType": "official_character_art",
+      "nameJa": "押田",
+      "nameStatus": "historical reviewed label; aliases not independently canon verified"
     },
     {
       "id": 63,

@@ -888,23 +888,25 @@
       "id": 63,
       "name": "赤星小梅",
       "file": null,
-      "sourcePage": "https://girls-und-panzer.jp/chara/",
+      "sourcePage": "https://girls-und-panzer.jp/chara/koume/",
       "credit": null,
       "reviewed": false,
       "rightsStatus": "unconfirmed",
       "enabled": false,
-      "sourceStatus": "individual image pending"
+      "sourceStatus": "official profile verified 2026-11-29; image not reviewed",
+      "nameJa": "赤星 小梅"
     },
     {
       "id": 64,
       "name": "優克莉莉",
       "file": null,
-      "sourcePage": "https://girls-und-panzer.jp/chara/",
+      "sourcePage": "https://girls-und-panzer.jp/chara/rukuriri/",
       "credit": null,
       "reviewed": false,
       "rightsStatus": "unconfirmed",
       "enabled": false,
-      "sourceStatus": "individual image pending"
+      "sourceStatus": "official profile verified 2026-11-29; image not reviewed",
+      "nameJa": "ルクリリ"
     }
   ],
   "reviewImport": "gup_manifest_v0112_reviewed.json"
